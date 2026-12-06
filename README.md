@@ -843,6 +843,7 @@ Proyek ini dilisensikan di bawah **MIT License** — lihat file [`LICENSE`](LICE
 
 - **Repository utama:** [rosyiddd666999/backend-merak](https://github.com/rosyiddd666999/backend-merak)
 - **Kontributor:** [PrasetyaRiski/kampung_merak](https://github.com/PrasetyaRiski/kampung_merak)
+- **Co-author:** Prasetya Riski — [@PrasetyaRiski](https://github.com/PrasetyaRiski)
 - **API produksi:** [`https://api-merak.ndalemkerto.com`](https://api-merak.ndalemkerto.com) — Swagger: [`/docs`](https://api-merak.ndalemkerto.com/docs)
 - **Tim:** Kampung Merak & Mitra Pengembang — modul IoT, backend, frontend, dan firmware ESP32.
 
